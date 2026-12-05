@@ -1,29 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-09-04",
-      "homeRuns": {
-        "rank": 7,
-        "value": 30
-      },
-      "runsBattedIn": {
-        "rank": 10,
-        "value": 80
-      },
-      "battingAverage": {
-        "rank": 16,
-        "value": 0.279
-      },
-      "earnedRunAverage": {
-        "rank": null,
-        "value": null
-      },
-      "strikeouts": {
-        "rank": 49,
-        "value": 95
-      }
-    },
-    {
       "date": "2026-09-05",
       "homeRuns": {
         "rank": 7,
@@ -2049,6 +2026,29 @@
     },
     {
       "date": "2026-12-04",
+      "homeRuns": {
+        "rank": 9,
+        "value": 30
+      },
+      "runsBattedIn": {
+        "rank": 27,
+        "value": 81
+      },
+      "battingAverage": {
+        "rank": 19,
+        "value": 0.275
+      },
+      "earnedRunAverage": {
+        "rank": null,
+        "value": null
+      },
+      "strikeouts": {
+        "rank": 67,
+        "value": 95
+      }
+    },
+    {
+      "date": "2026-12-05",
       "homeRuns": {
         "rank": 9,
         "value": 30
